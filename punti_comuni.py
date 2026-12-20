@@ -31,7 +31,7 @@ from collections import defaultdict
 import requests
 from shapely.geometry import shape
 
-BASE_ISTAT = "https://raw.githubusercontent.com/addisfederico-web/istat-portale/main/dati"
+BASE_ISTAT = "https://raw.githubusercontent.com/freidrichs-web/istat-portale/main/dati"
 COMUNI_URL = os.environ.get("COMUNI_URL", f"{BASE_ISTAT}/comuni/comuni_italiani.csv")
 CONFINI_URL = os.environ.get("CONFINI_URL", f"{BASE_ISTAT}/confini/comuni.geojson")
 PROVINCE_URL = os.environ.get("PROVINCE_URL", f"{BASE_ISTAT}/confini/province.geojson")
@@ -40,11 +40,11 @@ ALTIMETRIA_URL = os.environ.get(
 )
 LOCALITA_URL = os.environ.get(
     "LOCALITA_URL",
-    "https://raw.githubusercontent.com/addisfederico-web/osm-portale/main/dati/localita.csv",
+    "https://raw.githubusercontent.com/freidrichs-web/osm-portale/main/dati/localita.csv",
 )
 QUOTE_URL = os.environ.get(
     "QUOTE_URL",
-    "https://raw.githubusercontent.com/addisfederico-web/clima-portale/main/dati/zone_climatiche.csv",
+    "https://raw.githubusercontent.com/freidrichs-web/clima-portale/main/dati/zone_climatiche.csv",
 )
 USCITA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dati", "punti_comuni.csv")
 

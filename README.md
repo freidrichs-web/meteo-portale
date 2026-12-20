@@ -10,13 +10,13 @@ I file si trovano nel branch **`dati`**, che contiene sempre e solo l'ultima cor
 
 | File | Indirizzo |
 |---|---|
-| Previsioni giornaliere | `https://raw.githubusercontent.com/addisfederico-web/meteo-portale/dati/previsioni_giornaliere.csv` |
-| Previsioni orarie (gzip) | `https://raw.githubusercontent.com/addisfederico-web/meteo-portale/dati/previsioni_orarie.csv.gz` |
-| Punti usati e correzioni | `https://raw.githubusercontent.com/addisfederico-web/meteo-portale/dati/punti_comuni.csv` |
-| Stato dell'ultima corsa | `https://raw.githubusercontent.com/addisfederico-web/meteo-portale/dati/stato.json` |
-| Previsioni giornaliere 15 giorni (ECMWF) | `https://raw.githubusercontent.com/addisfederico-web/meteo-portale/dati/previsioni_giornaliere_ecmwf.csv` |
-| Previsioni ECMWF a 3/6 ore (gzip) | `https://raw.githubusercontent.com/addisfederico-web/meteo-portale/dati/previsioni_ecmwf.csv.gz` |
-| Stato dell'ultima corsa ECMWF | `https://raw.githubusercontent.com/addisfederico-web/meteo-portale/dati/stato_ecmwf.json` |
+| Previsioni giornaliere | `https://raw.githubusercontent.com/freidrichs-web/meteo-portale/dati/previsioni_giornaliere.csv` |
+| Previsioni orarie (gzip) | `https://raw.githubusercontent.com/freidrichs-web/meteo-portale/dati/previsioni_orarie.csv.gz` |
+| Punti usati e correzioni | `https://raw.githubusercontent.com/freidrichs-web/meteo-portale/dati/punti_comuni.csv` |
+| Stato dell'ultima corsa | `https://raw.githubusercontent.com/freidrichs-web/meteo-portale/dati/stato.json` |
+| Previsioni giornaliere 15 giorni (ECMWF) | `https://raw.githubusercontent.com/freidrichs-web/meteo-portale/dati/previsioni_giornaliere_ecmwf.csv` |
+| Previsioni ECMWF a 3/6 ore (gzip) | `https://raw.githubusercontent.com/freidrichs-web/meteo-portale/dati/previsioni_ecmwf.csv.gz` |
+| Stato dell'ultima corsa ECMWF | `https://raw.githubusercontent.com/freidrichs-web/meteo-portale/dati/stato_ecmwf.json` |
 
 Per il sito: i giorni coperti da ICON-2I (`previsioni_giornaliere.csv`) sono più precisi; dal quarto giorno in poi si usano quelli ECMWF (`previsioni_giornaliere_ecmwf.csv`, colonna `giorno_previsione`).
 
